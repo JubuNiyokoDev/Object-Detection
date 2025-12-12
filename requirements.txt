@@ -1,0 +1,6 @@
+ultralytics
+cvzone
+scikit-image
+filterpy
+lap
+omegaconf
